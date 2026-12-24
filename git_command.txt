@@ -19,3 +19,8 @@
  1696  git remote -v
  1697  git push origin master
  1698  history
+
+
+
+
+ I write this for pull code 
