@@ -13,3 +13,9 @@
  1684  git commit -m "Added testing.py file"
  1685  git log
  1686  history
+  1693  git remote add origin https://github.com/uttamgamdha567-cpu/github-for-devops-workshop.git
+ 1694  git remote -v
+ 1695  git remote set-url origin https://github.com/uttamgamdha567-cpu/github-for-devops-workshop.git 
+ 1696  git remote -v
+ 1697  git push origin master
+ 1698  history
