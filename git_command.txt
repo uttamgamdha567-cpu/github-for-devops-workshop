@@ -1,0 +1,15 @@
+1672  rmdir git-demo
+ 1673  ls-la git demo
+ 1674  ls -la git demo
+ 1675  ls -la git-demo
+ 1676  rm -r git-demo
+ 1677  rm -rf .git
+ 1678  clear
+ 1679  git init
+ 1680  git status
+ 1681  git add .
+ 1682  git status
+ 1683  \
+ 1684  git commit -m "Added testing.py file"
+ 1685  git log
+ 1686  history
